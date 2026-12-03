@@ -1,0 +1,5 @@
+model_year: 2008
+unsupported_commands_by_ecu:
+  "7E2":
+  - 7E2.7EA.222001
+  - 7E2.7EA.222002

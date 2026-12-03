@@ -1,0 +1,17 @@
+command_id: 7E0.0143
+test_cases:
+- expected_values:
+    LOAD_ABS: 26.27451
+  response: '7E80441430043'
+- expected_values:
+    LOAD_ABS: 27.05882
+  response: '7E80441430045'
+- expected_values:
+    LOAD_ABS: 30.19608
+  response: 7E8044143004D
+- expected_values:
+    LOAD_ABS: 32.15686
+  response: '7E80441430052'
+- expected_values:
+    LOAD_ABS: 64.70588
+  response: 7E804414300A5
