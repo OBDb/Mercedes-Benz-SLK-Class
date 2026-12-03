@@ -1,0 +1,17 @@
+command_id: 7E0.013E
+test_cases:
+- expected_values:
+    CATEMP12: 538.1
+  response: 7E804413E1695
+- expected_values:
+    CATEMP12: 579.2
+  response: 7E804413E1830
+- expected_values:
+    CATEMP12: 579.3
+  response: 7E804413E1831
+- expected_values:
+    CATEMP12: 582.6
+  response: 7E804413E1852
+- expected_values:
+    CATEMP12: 605.8
+  response: 7E804413E193A
