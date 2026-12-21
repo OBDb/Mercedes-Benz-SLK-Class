@@ -1,0 +1,44 @@
+command_id: 7E1.7E9.2134
+test_cases:
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E910106134021A0153
+    7E921031C0219000000
+    7E922000000FFFFFFFF
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E91010613402240155
+    7E921031C0222000000
+    7E922000001FFFFFFFF
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E910106134022E0156
+    7E921031C022A000000
+    7E922000001FFFFFFFF
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E91010613402300154
+    7E921031D0230000000
+    7E922000001FFFFFFFF
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E91010613402300155
+    7E921031B0230000000
+    7E922000001FFFFFFFF
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E91010613402310157
+    7E921031C0231000000
+    7E922000001FFFFFFFF
+- expected_values:
+    SLK_ATF_T_VAR_3: 0
+  response: |-
+    7E91010613402350157
+    7E921031C0233000000
+    7E922000001FFFFFFFF
